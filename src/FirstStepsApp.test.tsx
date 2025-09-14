@@ -2,7 +2,7 @@ import { afterEach, describe, expect, test, vi } from "vitest";
 import { FirstStepsApp } from "./FirstStepsApp";
 import { render, screen } from "@testing-library/react";
 
-const mockItemCounter = vi.fn((props: unknown) => {
+const mockItemCounter = vi.fn((_props: unknown) => {
     return <div data-testid="ItemCounter" />
 });
 
