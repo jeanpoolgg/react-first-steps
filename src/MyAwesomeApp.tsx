@@ -21,8 +21,8 @@ const myStyles: CSSProperties = {
 export const MyAwesomeApp = () => {
     return (
         <>
-            <h1>{firstName}</h1>
-            <h3>{lastName}</h3>
+            <h1 data-testid="first-name-title"> {firstName} </h1>
+            <h3> {lastName} </h3>
 
             <p>{favoritesGames.join(", ")}</p>
             <p>{2 + 2}</p>
