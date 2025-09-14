@@ -6,7 +6,7 @@ interface ItemInCart {
 }
 
 const ItemsInCart: ItemInCart[] = [
-    { productName: "Nintento Switch 2", quantity: 1 },
+    { productName: "Nintendo Switch 2", quantity: 1 },
     { productName: "Pro Controller", quantity: 2 },
     { productName: "Super Smash", quantity: 5 },
 ]
